@@ -184,6 +184,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mascot p{color:var(--mute);font-size:16px;margin:0 0 14px}
 .mascot ul{margin:0;padding-left:20px;color:var(--text);font-size:15px}.mascot li{margin:6px 0}
 @media(max-width:900px){.mascot{grid-template-columns:1fr 1fr}.mascot .txt{grid-column:1/-1}}
+
+.price s{display:block;font:500 16px Inter;color:var(--mute);text-decoration-thickness:1.5px;margin-bottom:2px}
+.sale{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:8px 14px;border-radius:999px;background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.35);color:var(--acc);font:700 14px Inter}
+.salenote{color:var(--mute);font-size:13px;text-align:center;margin-top:10px}
 </style>
 </head>
 <body>
@@ -252,19 +256,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section id="price"><div class="wrap">
   <span class="tag reveal">Pricing</span>
   <h2 class="reveal">Packages</h2>
+  <div class="sale reveal">🎄 Holiday prices — until January 9</div>
   <p class="lead reveal">50% upfront, 50% on delivery. You own all rights to the videos.</p>
   <div class="plans">
-    <div class="plan reveal"><h3>Trial</h3><div class="price">$90<small>/ €85</small></div><div class="term">2 days</div>
+    <div class="plan reveal"><h3>Trial</h3><div class="price"><s>$90</s>$69<small>/ €65</small></div><div class="term">2 days</div>
       <ul><li>1 video, 20–30 seconds</li><li>Script and voice-over</li><li>Captions and cover</li><li>1 round of revisions</li></ul>
       <a class="btn ghost" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Order</a></div>
-    <div class="plan hot reveal"><span class="badge">Most popular</span><h3>Series</h3><div class="price">$250<small>/ €235</small></div><div class="term">3 days</div>
+    <div class="plan hot reveal"><span class="badge">Most popular</span><h3>Series</h3><div class="price"><s>$250</s>$199<small>/ €189</small></div><div class="term">3 days</div>
       <ul><li>3-part video series</li><li>3-cover mosaic for your profile</li><li>Captions and hashtags</li><li>Built-in audience engagement</li></ul>
       <a class="btn" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Order</a></div>
-    <div class="plan reveal"><h3>Month</h3><div class="price">$690<small>/ €650</small></div><div class="term">full month</div>
+    <div class="plan reveal"><h3>Month</h3><div class="price"><s>$690</s>$549<small>/ €519</small></div><div class="term">full month</div>
       <ul><li>12 videos (4 series)</li><li>Content plan</li><li>Stories tied to your promos</li><li>Priority turnaround</li></ul>
       <a class="btn ghost" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Order</a></div>
   </div>
-  <p class="opts reveal">Second language +20% · launch prices until January 31 · 24-hour rush +30% · your voice, logo and product on screen — free</p>
+  <p class="salenote reveal">From January 10, 2027 prices go up to the crossed-out amounts.</p>
+  <p class="opts reveal">Second language +20% · 24-hour rush +30% · your voice, logo and product on screen — free</p>
 </div></section>
 
 <section id="landing"><div class="wrap">

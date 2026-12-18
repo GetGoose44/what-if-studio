@@ -184,6 +184,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .mascot p{color:var(--mute);font-size:16px;margin:0 0 14px}
 .mascot ul{margin:0;padding-left:20px;color:var(--text);font-size:15px}.mascot li{margin:6px 0}
 @media(max-width:900px){.mascot{grid-template-columns:1fr 1fr}.mascot .txt{grid-column:1/-1}}
+
+.price s{display:block;font:500 16px Inter;color:var(--mute);text-decoration-thickness:1.5px;margin-bottom:2px}
+.sale{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:8px 14px;border-radius:999px;background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.35);color:var(--acc);font:700 14px Inter}
+.salenote{color:var(--mute);font-size:13px;text-align:center;margin-top:10px}
 </style>
 </head>
 <body>
@@ -252,19 +256,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section id="price"><div class="wrap">
   <span class="tag reveal">Цены</span>
   <h2 class="reveal">Пакеты</h2>
+  <div class="sale reveal">🎄 Новогодние цены — до 9 января</div>
   <p class="lead reveal">50% предоплата, 50% после сдачи. Права на ролики — ваши.</p>
   <div class="plans">
-    <div class="plan reveal"><h3>Проба</h3><div class="price">5 000 ₽</div><div class="term">2 дня</div>
+    <div class="plan reveal"><h3>Проба</h3><div class="price"><s>5 000 ₽</s>3 900 ₽</div><div class="term">2 дня</div>
       <ul><li>1 ролик 20–30 секунд</li><li>Сценарий и озвучка</li><li>Субтитры и обложка</li><li>1 круг правок</li></ul>
       <a class="btn ghost" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Заказать</a></div>
-    <div class="plan hot reveal"><span class="badge">Выбирают чаще</span><h3>Серия</h3><div class="price">12 000 ₽</div><div class="term">3 дня</div>
+    <div class="plan hot reveal"><span class="badge">Выбирают чаще</span><h3>Серия</h3><div class="price"><s>12 000 ₽</s>9 900 ₽</div><div class="term">3 дня</div>
       <ul><li>3 ролика-серии</li><li>Мозаика из 3 обложек для профиля</li><li>Подписи и хэштеги</li><li>Механика вовлечения зрителей</li></ul>
       <a class="btn" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Заказать</a></div>
-    <div class="plan reveal"><h3>Месяц</h3><div class="price">39 000 ₽</div><div class="term">весь месяц</div>
+    <div class="plan reveal"><h3>Месяц</h3><div class="price"><s>39 000 ₽</s>32 000 ₽</div><div class="term">весь месяц</div>
       <ul><li>12 роликов (4 серии)</li><li>Контент-план</li><li>Темы под ваши акции</li><li>Приоритетные сроки</li></ul>
       <a class="btn ghost" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Заказать</a></div>
   </div>
-  <p class="opts reveal">Второй язык +20% · цены запуска действуют до 31 января · срочно за 24 часа +30% · ваш голос, логотип и товар в кадре — бесплатно</p>
+  <p class="salenote reveal">С 10 января 2027 года цены поднимутся до указанных зачёркнутых.</p>
+  <p class="opts reveal">Второй язык +20% · срочно за 24 часа +30% · ваш голос, логотип и товар в кадре — бесплатно</p>
 </div></section>
 
 <section id="landing"><div class="wrap">
