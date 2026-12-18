@@ -122,6 +122,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
+
+/* case + tools */
+.case{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center;margin-top:50px}
+.case img{width:100%;border-radius:var(--r);border:1px solid var(--line);display:block}
+.case ul{list-style:none;display:grid;gap:12px;margin:22px 0 30px}
+.case li{padding-left:26px;position:relative;color:var(--mute)}
+.case li::before{content:"";position:absolute;left:0;top:8px;width:12px;height:7px;border-left:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(-45deg)}
+.case .price{font-size:30px;margin:0 0 6px}
+.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.tool{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:10px;transition:border-color .2s,transform .2s}
+.tool:hover{border-color:#3a3a4a;transform:translateY(-2px)}
+.tool h3{font-size:20px}
+.tool p{color:var(--mute);font-size:15px;flex:1}
+.tool .go{font:600 14px Inter;color:var(--acc)}
+.note{color:var(--mute);font-size:13px;margin-top:16px}
+.lang{color:var(--acc)!important}
+@media (max-width:900px){.case{grid-template-columns:1fr}.tools{grid-template-columns:1fr}}
+
 @media (max-width:900px){
   section{padding:80px 0}
   .navlinks{display:none}
@@ -139,7 +157,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <nav id="nav"><div class="wrap">
   <a href="#" class="logo"><img src="media/logo.jpg" alt="">What If Studio</a>
-  <div class="navlinks"><a href="#works">Работы</a><a href="#how">Как работаем</a><a href="#price">Цены</a><a href="#faq">Вопросы</a></div>
+  <div class="navlinks"><a href="#works">Работы</a><a href="#how">Как работаем</a><a href="#price">Цены</a><a href="#faq">Вопросы</a><a href="en/" class="lang">EN</a></div>
   <a class="btn sm" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Написать</a>
 </div></nav>
 
@@ -211,6 +229,30 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <a class="btn ghost" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Заказать</a></div>
   </div>
   <p class="opts reveal">Второй язык +$40 за серию · срочно за 24 часа +30% · ваш голос, логотип и товар в кадре — бесплатно</p>
+</div></section>
+
+<!--CASE
+<section id="landing"><div class="wrap">
+  <span class="tag reveal">Ещё делаем</span>
+  <h2 class="reveal">Лендинги под ключ</h2>
+  <div class="case">
+    <a class="reveal" href="https://mosprofessional.ru" target="_blank" rel="noopener"><img src="media/case_mosprof.jpg" alt="Лендинг «Московский профессионал» — десктоп и мобильная версия" loading="lazy"></a>
+    <div class="reveal">
+      <p class="lead">Сайт-визитка или посадочная страница для услуги: дизайн, тексты, адаптив под телефон, домен и публикация. Пример — сайт учебного центра «Московский профессионал».</p>
+      <ul><li>Дизайн под ваш бренд, без шаблонов</li><li>Тексты, которые продают, и форма заявки</li><li>Быстрая загрузка и мобильная версия</li><li>Подключение домена и публикация</li></ul>
+      <div class="price">от 30 000 ₽</div><div class="term" style="color:var(--mute);font-size:14px;margin-bottom:24px">5–7 дней</div>
+      <div class="cta-row"><a class="btn ghost" href="https://mosprofessional.ru" target="_blank" rel="noopener">Смотреть сайт →</a><a class="btn" href="https://t.me/GetGoose44" target="_blank" rel="noopener">Обсудить лендинг</a></div>
+    </div>
+  </div>
+</div></section>
+CASE-->
+
+<section id="tools"><div class="wrap">
+  <span class="tag reveal">Инструменты</span>
+  <h2 class="reveal">На чём мы работаем</h2>
+  <p class="lead reveal">Тот же стек можно попробовать самому — ссылки ниже.</p>
+  <div class="tools"><a class="tool reveal" href="https://higgsfield.ai?fpr=nikita-9a81f9" target="_blank" rel="noopener sponsored"><h3>Higgsfield</h3><p>Генерация кадров и анимации: Kling, Nano Banana, Seedance — в одном месте.</p><span class="go">Попробовать Higgsfield →</span></a><a class="tool reveal" href="https://elevenlabs.io" target="_blank" rel="noopener"><h3>ElevenLabs</h3><p>Озвучка живыми голосами на 30+ языках и звуковые эффекты.</p><span class="go">Попробовать ElevenLabs →</span></a><a class="tool reveal" href="https://claude.ai" target="_blank" rel="noopener"><h3>Claude</h3><p>Сценарии, монтажный «завод» и автоматизация всего процесса.</p><span class="go">Открыть Claude →</span></a></div>
+  <p class="note reveal">Ссылка на Higgsfield — партнёрская: если оформите подписку по ней, мы получим комиссию. Для вас цена не меняется.</p>
 </div></section>
 
 <section id="faq"><div class="wrap">
