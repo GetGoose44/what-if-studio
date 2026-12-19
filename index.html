@@ -9,6 +9,7 @@
 <meta property="og:description" content="Сценарий, кадры, озвучка и монтаж за 3 дня — без съёмок.">
 <meta property="og:image" content="media/showreel.jpg">
 <meta name="theme-color" content="#08080c">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -177,13 +178,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 .tlogo.pad img{width:26px;height:26px;object-fit:contain}
 .tlogo.claude{background:#1f1e1d}
 
-.mascot{display:grid;grid-template-columns:220px 1fr 1.1fr;gap:28px;align-items:center;margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.02)}
+.mascot{display:grid;grid-template-columns:200px 200px 1fr;gap:28px;align-items:center;margin-top:56px;padding:28px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.02)}
 .mascot .shot{width:100%}
-.mascot .sheet{width:100%;border-radius:14px;border:1px solid var(--line);display:block}
+.mascot .sheet{width:100%;border-radius:14px;border:1px solid var(--line);display:block;margin-top:16px}
 .mascot h3{font-size:clamp(22px,2.6vw,30px);margin:0 0 12px}
 .mascot p{color:var(--mute);font-size:16px;margin:0 0 14px}
 .mascot ul{margin:0;padding-left:20px;color:var(--text);font-size:15px}.mascot li{margin:6px 0}
 @media(max-width:900px){.mascot{grid-template-columns:1fr 1fr}.mascot .txt{grid-column:1/-1}}
+.mascot figcaption{color:var(--mute);font-size:13px;margin-top:8px;text-align:center}
 
 .price s{display:block;font:500 16px Inter;color:var(--mute);text-decoration-thickness:1.5px;margin-bottom:2px}
 .sale{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:8px 14px;border-radius:999px;background:rgba(255,214,10,.12);border:1px solid rgba(255,214,10,.35);color:var(--acc);font:700 14px Inter}
@@ -239,7 +241,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
   <div class="shots-head reveal"><h3>Не только динозавры</h3><p>Любая сцена под ваш бизнес — от кофейни до недвижимости. Кадры, которые мы сгенерировали:</p></div>
   <div class="shots"><div class="shot reveal"><video data-src="media/shots/s1.mp4?v=2" poster="media/shots/s1.jpg?v=2" muted loop playsinline preload="none"></video><span>Кофейня</span></div><div class="shot reveal"><video data-src="media/shots/s2.mp4?v=2" poster="media/shots/s2.jpg?v=2" muted loop playsinline preload="none"></video><span>Товар для маркетплейса</span></div><div class="shot reveal"><video data-src="media/shots/s3.mp4?v=2" poster="media/shots/s3.jpg?v=2" muted loop playsinline preload="none"></video><span>Недвижимость</span></div><div class="shot reveal"><video data-src="media/shots/s4.mp4?v=2" poster="media/shots/s4.jpg?v=2" muted loop playsinline preload="none"></video><span>Предметная съёмка</span></div><div class="shot reveal"><video data-src="media/shots/s5.mp4?v=2" poster="media/shots/s5.jpg?v=2" muted loop playsinline preload="none"></video><span>Город на рассвете</span></div><div class="shot reveal"><video data-src="media/shots/s6.mp4?v=2" poster="media/shots/s6.jpg?v=2" muted loop playsinline preload="none"></video><span>Праздничная атмосфера</span></div></div>
-  <div class="mascot reveal"><div class="shot"><video id="mascot-v" data-src="media/shots/mascot.mp4?v=2" poster="media/shots/mascot.jpg?v=2" muted loop playsinline preload="none" aria-label="Мистер Вискерс в роли эксперта моды"></video><button class="sound" data-for="mascot-v" aria-label="Включить звук">🔇</button></div><img class="sheet" src="media/shots/mascot_sheet.jpg" alt="Лист персонажа Мистера Вискерса: 4 ракурса" loading="lazy"><div class="txt"><h3>Свой персонаж для бренда</h3><p>Придумаем героя — кота, пса или маскота вашей кофейни — и он будет одним и тем же в каждом ролике. Как наш Мистер Вискерс: сначала лист персонажа в 4 ракурсах, дальше он снимается в любых сценах и переигрывает мемы.</p><ul><li>Внешность и характер под ваш бренд</li><li>Не «плывёт» от ролика к ролику</li><li>Говорит вашим текстом, двигается как живой</li></ul></div></div>
+  <div class="mascot reveal"><figure style="margin:0"><div class="shot"><video id="mascot-v" data-src="media/shots/mascot.mp4?v=2" poster="media/shots/mascot.jpg?v=2" muted loop playsinline preload="none" aria-label="Мистер Вискерс в роли эксперта моды"></video><button class="sound" data-for="mascot-v" aria-label="Включить звук">🔇</button></div><figcaption>Мем «Смотря какой fabric»</figcaption></figure><figure style="margin:0"><div class="shot"><video data-src="media/shots/mascot2.mp4?v=1" poster="media/shots/mascot2.jpg?v=1" muted loop playsinline preload="none" aria-label="Мистер Вискерс выходит на район"></video></div><figcaption>Рэп-клип в подъезде</figcaption></figure><div class="txt"><h3>Свой персонаж для бренда</h3><p>Придумаем героя — кота, пса или маскота вашей кофейни — и он будет одним и тем же в каждом ролике. Как наш Мистер Вискерс: сначала лист персонажа в 4 ракурсах, дальше он снимается в любых сценах и переигрывает мемы.</p><ul><li>Внешность и характер под ваш бренд</li><li>Не «плывёт» от ролика к ролику</li><li>Говорит вашим текстом, двигается как живой</li></ul><img class="sheet" src="media/shots/mascot_sheet.jpg" alt="Лист персонажа Мистера Вискерса: 4 ракурса" loading="lazy"></div></div>
 </div></section>
 
 <section id="how" style="background:linear-gradient(180deg,transparent,rgba(255,255,255,.015),transparent)"><div class="wrap">
